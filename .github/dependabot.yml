@@ -5,7 +5,8 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: daily # a tekalib/.workflows release lands within a day; others still wait 7
+      interval: weekly # a tekalib/.workflows release lands the next Tuesday; others still wait 7
+      day: tuesday
       time: '10:00'
       timezone: Europe/Paris
     cooldown: # a hijacked release is usually pulled within days; never be its first install
